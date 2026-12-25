@@ -1,0 +1,5 @@
+ENTRY = ""
+
+
+def main():
+    pass
